@@ -12,11 +12,10 @@ I enjoy building practical software, understanding complex systems, and solving 
 
 **Languages:** Python, SQL, TypeScript, Java, PHP
 
-**Data & Backend:** PostgreSQL, Pandas, NumPy, scikit-learn
+**Data & Backend:** SQL, Pandas, NumPy, scikit-learn, APIs
 
-**AI & Automation:** LangGraph, RAG, Dataiku, LLM applications
+**AI & Automation:** AI agents: LangGraph, RAG, Data Pipelines, LLM applications
 
-**Development:** Astro.js, Streamlit, Git, Linux
 
 ### Interests
 
