@@ -2,6 +2,8 @@
 
 I enjoy building practical software, understanding complex systems, and solving engineering problems through clean, reliable implementations. My interests span backend development, data processing, automation, and systems engineering.
 
+I also love chess, where I have earned the FIDE International Master title so far.
+
 ### Currently Building
 
 - **[LedgerLite](#)** — A lightweight application for financial transaction processing and analysis.
